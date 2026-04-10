@@ -1,0 +1,17 @@
+[project]
+name = "pyspark-refresher-crashcourse"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Ekele Nnorom",email = "ekele.nnorom@gmail.com"}
+]
+readme = "README.md"
+requires-python = "^3.10"
+dependencies = [
+    "pyspark (>=4.1.1,<5.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

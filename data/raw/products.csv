@@ -1,0 +1,6 @@
+product_id,product_name,category,price
+P101,Keyboard,Electronics,50.0
+P102,Mouse,Electronics,25.0
+P103,Desk,Furniture,200.0
+P104,Chair,Furniture,120.0
+P105,Notebook,Office Supplies,5.0
